@@ -221,3 +221,12 @@ table.plain th { background: var(--surface-2); font-weight: 700; }
   .hero { padding: 44px 0 24px; }
   .panel { padding: 24px; }
 }
+
+/* النسخة الكاملة: علامة صغيرة على البطاقات التي تحتاج شراءً، وعلى شرحها. */
+.pro-tag {
+  display: inline-block; font-size: .72rem; font-weight: 700; line-height: 1.6;
+  color: var(--brand-ink); background: var(--surface-2);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 1px 10px; margin-inline-start: 8px; vertical-align: middle;
+  white-space: nowrap;
+}
