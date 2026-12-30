@@ -211,7 +211,6 @@ pre.message {
   background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius);
 }
 .legal-body > ol { padding-inline-start: 1.5em; margin: 0 0 1em; }
-@media (min-width: 861px) { #guides .cards { grid-template-columns: repeat(2, 1fr); } }
 
 /* التذييل */
 .site-footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 34px 0 46px; color: var(--muted); font-size: .93rem; }
