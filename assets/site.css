@@ -206,6 +206,12 @@ table.plain { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-s
 table.plain th, table.plain td { text-align: start; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 table.plain th { background: var(--surface-2); font-weight: 700; }
 .table-scroll { overflow-x: auto; }
+pre.message {
+  font: inherit; white-space: pre-wrap; margin: 8px 0 20px; padding: 18px 20px; max-width: 46ch;
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.legal-body > ol { padding-inline-start: 1.5em; margin: 0 0 1em; }
+@media (min-width: 861px) { #guides .cards { grid-template-columns: repeat(2, 1fr); } }
 
 /* التذييل */
 .site-footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 34px 0 46px; color: var(--muted); font-size: .93rem; }
